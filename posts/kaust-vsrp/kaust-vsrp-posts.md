@@ -52,12 +52,12 @@ Send this to one STEM student with a 3.5 GPA. It could be their first trip abroa
 First comment:
 Apply here (official page): https://admissions.kaust.edu.sa/study/internships
 
-## X (free account: thread of 6, every post under 280 characters as X counts them (bold letters count as 2), link only in the last post)
+## X (free account: thread of 6, every post under 280 characters, link only in the last post)
 
 Pick one opening post. A is the recommended one (same shape as the viral MBZUAI post).
 
 1/ option A
-𝗦𝗮𝘂𝗱𝗶 𝗔𝗿𝗮𝗯𝗶𝗮 𝘄𝗶𝗹𝗹 𝗳𝗹𝘆 𝘆𝗼𝘂 𝗶𝗻, 𝗴𝗶𝘃𝗲 𝘆𝗼𝘂 𝘆𝗼𝘂𝗿 𝗼𝘄𝗻 𝗿𝗼𝗼𝗺 𝗮𝗻𝗱 𝗽𝗮𝘆 𝘆𝗼𝘂 $𝟭,𝟬𝟬𝟬 𝗮 𝗺𝗼𝗻𝘁𝗵.
+Saudi Arabia will fly you in, give you your own room and pay you $1,000 a month.
 
 To do research. For 2 to 6 months.
 
@@ -66,7 +66,7 @@ No application fee. No deadline.
 Most students in Pakistan have never heard of it:
 
 1/ option B
-𝗠𝗼𝘀𝘁 𝘀𝘁𝘂𝗱𝗲𝗻𝘁𝘀 𝘁𝗵𝗶𝗻𝗸 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵 𝗮𝗯𝗿𝗼𝗮𝗱 𝗺𝗲𝗮𝗻𝘀 𝗮 𝗯𝗶𝗴 𝗳𝗲𝗲 𝗮𝗻𝗱 𝗮 𝘆𝗲𝗮𝗿 𝗼𝗳 𝘄𝗮𝗶𝘁𝗶𝗻𝗴.
+Most students think research abroad means a big fee and a year of waiting.
 
 KAUST in Saudi Arabia asks for neither.
 
@@ -75,17 +75,17 @@ $1,000 a month. Flights paid. Your own room.
 And you can apply in any month:
 
 1/ option C
-$𝟭,𝟬𝟬𝟬 𝗮 𝗺𝗼𝗻𝘁𝗵.
-𝗙𝗿𝗲𝗲 𝗳𝗹𝗶𝗴𝗵𝘁𝘀.
-𝗬𝗼𝘂𝗿 𝗼𝘄𝗻 𝗿𝗼𝗼𝗺.
-𝗭𝗲𝗿𝗼 𝗮𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗳𝗲𝗲.
+$1,000 a month.
+Free flights.
+Your own room.
+Zero application fee.
 
 KAUST in Saudi Arabia is paying students to do research, and it's open all year.
 
 Here's who can apply:
 
 2/
-𝗪𝗵𝗮𝘁 𝘆𝗼𝘂 𝗴𝗲𝘁:
+What you get:
 
 - $1,000 a month stipend
 - Return flights to KAUST
@@ -94,7 +94,7 @@ Here's who can apply:
 - 2 to 6 months, you pick the dates
 
 3/
-𝗪𝗵𝗼 𝗰𝗮𝗻 𝗮𝗽𝗽𝗹𝘆:
+Who can apply:
 
 - 3rd year+ bachelor's or master's in STEM
 - GPA 3.5+ out of 4
@@ -104,7 +104,7 @@ Here's who can apply:
 Not for PhD students.
 
 4/
-𝗛𝗼𝘄 𝘁𝗼 𝗮𝗽𝗽𝗹𝘆:
+How to apply:
 
 1. Pick 1 project from 100+ faculty projects
 2. CV, transcripts, statement of purpose
@@ -128,15 +128,15 @@ Follow for more funded opportunities like this.
 
 ## Facebook
 
-𝗞𝗔𝗨𝗦𝗧 𝘄𝗶𝗹𝗹 𝗳𝗹𝘆 𝘆𝗼𝘂 𝘁𝗼 𝗦𝗮𝘂𝗱𝗶 𝗔𝗿𝗮𝗯𝗶𝗮 𝗮𝗻𝗱 𝗽𝗮𝘆 𝘆𝗼𝘂 $𝟭,𝟬𝟬𝟬 𝗮 𝗺𝗼𝗻𝘁𝗵 𝘁𝗼 𝗱𝗼 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵.
+KAUST will fly you to Saudi Arabia and pay you $1,000 a month to do research.
 
 KAUST is a research university in Saudi Arabia. It gives you your own room, pays your flights, and there's no application fee.
 
 It's called the Visiting Student Research Program. You choose a project from more than 100 faculty projects, and you stay for 2 to 6 months. You also pick your own start date, because they take applications all year.
 
-𝗪𝗵𝗼 𝗰𝗮𝗻 𝗮𝗽𝗽𝗹𝘆? Students in their 3rd year or above of a bachelor's, or in a master's, in any STEM subject, with a GPA of 3.5 or more. You need English proof like IELTS 6.5 or Duolingo 110. If you graduated recently, you can still apply as long as you finished within a year of your start date.
+Who can apply? Students in their 3rd year or above of a bachelor's, or in a master's, in any STEM subject, with a GPA of 3.5 or more. You need English proof like IELTS 6.5 or Duolingo 110. If you graduated recently, you can still apply as long as you finished within a year of your start date.
 
-𝗧𝗼 𝗮𝗽𝗽𝗹𝘆 you need your CV, transcripts in English, a statement of purpose, one teacher who can recommend you and a passport valid for at least 6 months.
+To apply you need your CV, transcripts in English, a statement of purpose, one teacher who can recommend you and a passport valid for at least 6 months.
 
 Official page: https://admissions.kaust.edu.sa/study/internships
 
@@ -153,7 +153,7 @@ Tag one student who should be in Saudi Arabia doing research next summer.
 
 ## Instagram caption
 
-𝗞𝗔𝗨𝗦𝗧 𝘄𝗶𝗹𝗹 𝗳𝗹𝘆 𝘆𝗼𝘂 𝘁𝗼 𝗦𝗮𝘂𝗱𝗶 𝗔𝗿𝗮𝗯𝗶𝗮 𝗮𝗻𝗱 𝗽𝗮𝘆 𝘆𝗼𝘂 $𝟭,𝟬𝟬𝟬 𝗮 𝗺𝗼𝗻𝘁𝗵 to do research for 2 to 6 months. You get your own room, and there's no application fee.
+KAUST will fly you to Saudi Arabia and pay you $1,000 a month to do research for 2 to 6 months. You get your own room, and there's no application fee.
 
 It's for 3rd year+ bachelor's and master's students in STEM with a GPA of 3.5 or more. Applications are open all year, so you choose when you go.
 
