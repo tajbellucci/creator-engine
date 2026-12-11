@@ -18,39 +18,43 @@ Images (own design, each in its platform's size):
 - Facebook: kaust-vsrp-facebook-1200x630.jpg
 - Instagram: kaust-vsrp-instagram-slide1 to slide6 (1080x1350)
 
-## LinkedIn
+## LinkedIn (same shape as the Dec 10 MBZUAI post: bold hook and headings, link in the post, follow line with your handle)
 
-𝗞𝗔𝗨𝗦𝗧 𝘄𝗶𝗹𝗹 𝗳𝗹𝘆 𝘆𝗼𝘂 𝘁𝗼 𝗦𝗮𝘂𝗱𝗶 𝗔𝗿𝗮𝗯𝗶𝗮 𝗮𝗻𝗱 𝗽𝗮𝘆 𝘆𝗼𝘂 $𝟭,𝟬𝟬𝟬 𝗮 𝗺𝗼𝗻𝘁𝗵 𝘁𝗼 𝗱𝗼 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵.
+𝐊𝐀𝐔𝐒𝐓 𝐰𝐢𝐥𝐥 𝐟𝐥𝐲 𝐲𝐨𝐮 𝐭𝐨 𝐒𝐚𝐮𝐝𝐢 𝐀𝐫𝐚𝐛𝐢𝐚 𝐚𝐧𝐝 𝐩𝐚𝐲 𝐲𝐨𝐮 $𝟏,𝟎𝟎𝟎 𝐚 𝐦𝐨𝐧𝐭𝐡 𝐭𝐨 𝐝𝐨 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡.
 
-It's the KAUST Visiting Student Research Program, and it's open all year.
+It's called the KAUST Visiting Student Research Program, run by @KAUST (King Abdullah University of Science and Technology)
 
-𝗪𝗵𝗮𝘁 𝘆𝗼𝘂 𝗴𝗲𝘁
+𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐠𝐞𝐭:
+You work on a real faculty research project, and the costs are covered:
 • $1,000 a month stipend
-• Return flights paid
+• Return flights
 • Your own bedroom and bathroom
 • Access to KAUST's core labs
 • 2 to 6 months, and you pick the dates
 
-𝗪𝗵𝗮𝘁 𝘆𝗼𝘂 𝗱𝗼𝗻'𝘁 𝗻𝗲𝗲𝗱
-• An application fee
+𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐝𝐨𝐧'𝐭 𝐧𝐞𝐞𝐝:
+• To pay an application fee
 • To wait for a deadline
+• To be from Saudi Arabia
 
-𝗧𝗵𝗲 𝗰𝗼𝗻𝗱𝗶𝘁𝗶𝗼𝗻
-You must be a 3rd year+ bachelor's or a master's student in STEM with a GPA of 3.5 or more. You also need English proof, like IELTS 6.5 or Duolingo 110. Graduated recently? You can still apply if you finished within a year of your start date.
+𝐓𝐡𝐞 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧:
+It's for STEM students near the end of their degree:
+• You're in the 3rd year or later of a STEM bachelor's, or doing a master's
+• CGPA of 3.5 out of 4.0 or more
+• An English test score (IELTS 6.5 or Duolingo 110, among others)
+• Graduated recently? You can still apply within a year of your start date
 
-𝗛𝗼𝘄 𝘁𝗼 𝗮𝗽𝗽𝗹𝘆
-Pick one project from 100+ faculty projects. Send your CV, transcripts and a statement of purpose. Add one teacher as your recommender, and KAUST emails them directly.
+Applications are open all year. 𝐃𝐞𝐚𝐝𝐥𝐢𝐧𝐞: 𝐧𝐨𝐧𝐞, 𝐢𝐭'𝐬 𝐫𝐨𝐥𝐥𝐢𝐧𝐠.
 
-So many students in Pakistan think research abroad means years of waiting and a big application fee. This one costs nothing to apply, and you choose when you go.
+To apply, pick one of 100+ faculty projects and send your CV, transcripts and a statement of purpose.
 
-Link in the first comment.
+Apply here: https://admissions.kaust.edu.sa/study/internships
 
-Send this to one STEM student with a 3.5 GPA. It could be their first trip abroad.
+Send it to a friend who wants to do research abroad.
 
-#Internship #Research #STEM #Pakistan #StudyAbroad
+♻️ Repost to help someone find this.
 
-First comment:
-Apply here (official page): https://admissions.kaust.edu.sa/study/internships
+Follow @Taj Magsi for more verified opportunities
 
 ## X (free account: thread of 6, every post under 280 characters, link only in the last post)
 
