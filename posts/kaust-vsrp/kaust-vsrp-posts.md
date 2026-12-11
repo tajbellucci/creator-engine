@@ -18,7 +18,7 @@ Images (own design, each in its platform's size):
 - Facebook: kaust-vsrp-facebook-1200x630.jpg
 - Instagram: kaust-vsrp-instagram-slide1 to slide6 (1080x1350)
 
-## LinkedIn (same shape as the Dec 10 MBZUAI post: bold hook and headings, link in the post, follow line with your handle)
+## LinkedIn (same shape as the Dec 10 MBZUAI post. Buffer can't tag your own profile, so the follow line uses your profile link, which is clickable)
 
 𝐊𝐀𝐔𝐒𝐓 𝐰𝐢𝐥𝐥 𝐟𝐥𝐲 𝐲𝐨𝐮 𝐭𝐨 𝐒𝐚𝐮𝐝𝐢 𝐀𝐫𝐚𝐛𝐢𝐚 𝐚𝐧𝐝 𝐩𝐚𝐲 𝐲𝐨𝐮 $𝟏,𝟎𝟎𝟎 𝐚 𝐦𝐨𝐧𝐭𝐡 𝐭𝐨 𝐝𝐨 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡.
 
@@ -54,7 +54,7 @@ Send it to a friend who wants to do research abroad.
 
 ♻️ Repost to help someone find this.
 
-Follow @Taj Magsi for more verified opportunities
+Follow Taj Magsi for more verified opportunities: https://www.linkedin.com/in/tajmagsi
 
 ## X (free account: thread of 6, every post under 280 characters, link only in the last post)
 
