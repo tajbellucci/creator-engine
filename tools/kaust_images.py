@@ -1,6 +1,7 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont
 OUT = sys.argv[1]
+CREDIT = sys.argv[2] if len(sys.argv)>2 else "Taj Magsi"
 F = "/usr/share/fonts/opentype/inter/"
 def font(w, s): return ImageFont.truetype(F + {"b":"Inter-Bold.otf","sb":"Inter-SemiBold.otf","m":"Inter-Medium.otf","r":"Inter-Regular.otf"}[w], s)
 BG=(15,27,42); GOLD=(245,185,66); WHITE=(246,244,239); MUTED=(160,176,196); TEAL=(60,198,168); PANEL=(26,41,62); DOT=(45,62,84); INK=(15,27,42)
@@ -23,7 +24,7 @@ def pill(d,x,y,text,f,padx=28,pady=14):
     d.text((x+padx,y+pady-b[1]+3),text,font=f,fill=INK)
     return y+h+2*pady+6
 
-def footer(d,x,y): d.text((x,y),"Shared by Taj Magsi  ·  AI educator, Karachi",font=font("r",30),fill=MUTED)
+def footer(d,x,y): d.text((x,y),CREDIT,font=font("r",30),fill=MUTED)
 
 def checklist(d,x,y,items,f,gap):
     for it in items:
@@ -58,7 +59,7 @@ def landscape(name,W,H,s):
     for it in ["Flights paid","Private room","No fee","2 to 6 months"]:
         check(d,px+int(40*s),yy+4,int(22*s)); d.text((px+int(102*s),yy),it,font=f,fill=WHITE); yy+=int(72*s)
     pill(d,px+int(40*s),yy+int(14*s),"Apply any time",font("b",int(36*s)),padx=int(26*s),pady=int(12*s))
-    d.text((x,H-int(80*s)),"Shared by Taj Magsi  ·  AI educator, Karachi",font=font("r",int(30*s)),fill=MUTED)
+    d.text((x,H-int(80*s)),CREDIT,font=font("r",int(30*s)),fill=MUTED)
     im.save(f"{OUT}/{name}",quality=92)
 
 # Instagram slides
