@@ -62,8 +62,9 @@ Apply here: [official link]
 
 Send it to a friend who [specific person who needs it].
 ♻️ Repost to help someone find this.
-Follow Taj Magsi for AI bites and funded opportunities: https://www.linkedin.com/in/tajmagsi
+Follow @Taj Magsi for AI bites and funded opportunities.
 ```
+The follow line tags him, with no profile link (Taj's rule, 13 Dec 2026). Buffer can't tag his own profile, so he adds the tag by editing the live post.
 
 ## X thread template (free account, every post under 280 characters, link only in the last post)
 
@@ -104,7 +105,7 @@ Send this to [specific friend].
 | Emoji | 👉 on every bullet | Plain bullets, few emoji |
 | Link | No link, "Search [name] to apply" (protects reach) | Link in the post |
 | Catch | Its own prose paragraph | Usually inside "The condition" bullets |
-| Ending | Reframe line, comment question, P.S. with own site | "Send it to a friend...", "♻️ Repost...", follow line with profile link |
+| Ending | Reframe line, comment question, P.S. with own site | "Send it to a friend...", "♻️ Repost...", follow line that tags him (no profile link) |
 | Proof line | Track record numbers near the top | Not usually there |
 
 The filled example (InnoFounder) keeps his bold hook and headings, his link and his three closing lines, and takes
@@ -159,7 +160,7 @@ Who would you build your startup with in Hamburg?
 
 Send it to a friend who's studying in Germany.
 ♻️ Repost to help someone find this.
-Follow Taj Magsi for AI bites and funded opportunities: https://www.linkedin.com/in/tajmagsi
+Follow @Taj Magsi for AI bites and funded opportunities.
 ```
 
 ### X thread
