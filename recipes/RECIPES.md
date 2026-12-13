@@ -73,6 +73,12 @@ House style he never breaks: one idea per post; lines ≤ ~12 words; one-line pa
 **Evidence**: "24 slides to scroll until mastering it... before it starts mastering you."
 **2026 fit**: carousels at 6.6% ER are the strongest static format; his scrappy-beats-branded rule still holds.
 
+### R13 — Opportunity Breakdown
+**When**: sharing a funded program (grant, fellowship, residency, internship). Taj's "funded opportunities" pillar.
+**Skeleton**: `[Who] pays you [amount] for [time], [what it doesn't cost] / [proof: N funded, total, since year] / [program + who runs it + money source] / What you get: 👉… / Who it's for: 👉… / How to apply: 👉… / The catch: [prose paragraph] / [reframe or audience line] / [question] / [CTA]`
+**Evidence**: a founder-grant post Taj shared (670 reactions, 52 comments, 36 reposts, Dec 2026). Full template, image spec and a filled InnoFounder example in [r13-opportunity-breakdown.md](r13-opportunity-breakdown.md).
+**2026 fit**: strong — the honest catch paragraph builds trust and the question drives comments. Check every figure on the official page the day you post.
+
 ---
 
 ## §checklist — grading gate (checker agent runs this on every draft)
@@ -93,5 +99,6 @@ House style he never breaks: one idea per post; lines ≤ ~12 words; one-line pa
 |---|---|---|---|---|---|---|
 | R1 | 0 | — | — | — | — | untested |
 | R2–R12 | 0 | — | — | — | — | untested |
+| R13 | 0 | — | — | — | — | untested |
 
 Retire a recipe after 3 consecutive <0.5x-baseline posts. Double down after 2 outliers. Quarterly: re-run the extraction pipeline (content-os.md §4) to refresh the library against the live meta.

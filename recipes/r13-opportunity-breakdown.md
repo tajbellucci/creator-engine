@@ -1,0 +1,204 @@
+# R13 Opportunity Breakdown: a style for program and opportunity posts
+
+Pattern taken from another creator's founder-grant post that Taj shared on 13 Dec 2026
+(670 reactions, 52 comments, 36 reposts when he saw it). Structure and voice only.
+Never reuse that post's sentences, photo or branding.
+
+## What makes it work
+
+1. **Money hook, in plain words.** Two short sentences: who pays, how much, for how long, and what it doesn't cost you. Then one line that it's open now.
+2. **Proof line.** One sentence with the track record: how many people got it, how much was given, since when.
+3. **Who runs it.** Name the program and the organisation, and say where the money comes from. A short punch line contrasts it with the usual option ("Not from a VC.").
+4. **Three labelled sections** with a colon, each followed by 👉 bullets: What you get / Who it's for / How to apply. Every bullet is a whole short sentence, and the best ones add a plain twist ("as a grant you don't pay back").
+5. **Honest catch paragraph.** "The catch" in prose, not bullets: location, age limits, caps, the date rule. This builds trust and stops wasted applications.
+6. **One-line reframe.** What this money costs you compared with the normal route ("Most first money costs equity. This one costs a [city] address.").
+7. **Closing question** that invites comments, tied to the catch.
+8. **Sign-off.** A short P.S. pointing to his own site.
+9. **Image.** Editorial magazine look: photo of the place, dark bottom band, small boxed tag ("Grant"), big serif headline that repeats the hook with the numbers, thin rule, small footer with photo credit left and the site right.
+
+Also true of the post: no hashtags, no bold, one emoji type only (👉), no link in the post (it says "Search [name] to apply"), no em dashes, simple words.
+
+## LinkedIn template
+
+```
+[Who] will pay you [amount] a [period] to [do the thing you want]. [What it doesn't cost you: no shares / no fee / no repayment].
+
+[Duration]. [Total cap]. Applications are open.
+
+[Number] [people/teams] have already got it. [Total amount] given out since [year].
+
+The program is [Program name], run by [organisation] for [who it serves]. [Where the money comes from, one short line].
+
+What you get:
+
+👉 [Main money benefit, with the twist]
+👉 [Second benefit]
+👉 [What you can spend it on]
+👉 [Support or network]
+
+Who it's for:
+
+👉 [Main fit]
+👉 [Team or individual rule]
+👉 [Stage or age rule]
+
+How to apply:
+
+👉 [What you submit, with limits]
+👉 [Language or format]
+👉 [Steps after you apply]
+👉 [How long it takes]
+
+The catch, before you get excited:
+[Location rule. Age or date rule. Cap maths. One honest sentence each.]
+
+[One line on who this works for in Taj's audience, and who it doesn't.]
+
+Deadline: [date, or "none, it's rolling"].
+
+Apply here: [official link]
+
+[Closing question tied to the catch?]
+
+Send it to a friend who [specific person who needs it].
+♻️ Repost to help someone find this.
+Follow Taj Magsi for AI bites and funded opportunities: https://www.linkedin.com/in/tajmagsi
+```
+
+## X thread template (free account, every post under 280 characters, link only in the last post)
+
+```
+1/ [Who] will pay you [amount] a [period] to [thing].
+[Duration]. [Cap]. [What it doesn't cost].
+Here's the program, and the catch 🧵
+
+2/ It's [Program], run by [organisation].
+[Number] funded since [year]. [Total] given out.
+[Money source contrast].
+
+3/ Who it's for:
+• [fit]
+• [team rule]
+• [stage rule]
+• [what to submit]
+
+4/ The catch: [main limit].
+[One or two plain sentences].
+[Who this still works for].
+
+5/ Deadline: [date].
+Apply: [link]
+Send this to [specific friend].
+```
+
+## Image spec
+- LinkedIn 1080x1350, X 1600x900.
+- Dark band at the bottom, small boxed tag (Grant / Fellowship / Residency / Internship), big serif headline with the main numbers, thin rule, footer: program and organisation on the left, "Taj Magsi · linkedin.com/in/tajmagsi" on the right.
+- Use a photo of the place only if Taj owns it or it's free to use. Otherwise a plain dark card.
+
+## Where this differs from Taj's current format (he picks)
+
+| Part | This style | His current format (MBZUAI, KAUST, Astera) |
+|---|---|---|
+| Hook and headings | No bold anywhere | Bold hook and bold headings (LinkedIn only) |
+| Emoji | 👉 on every bullet | Plain bullets, few emoji |
+| Link | No link, "Search [name] to apply" (protects reach) | Link in the post |
+| Catch | Its own prose paragraph | Usually inside "The condition" bullets |
+| Ending | Reframe line, comment question, P.S. with own site | "Send it to a friend...", "♻️ Repost...", follow line with profile link |
+| Proof line | Track record numbers near the top | Not usually there |
+
+The filled example (InnoFounder) keeps his bold hook and headings, his link and his three closing lines, and takes
+the 👉 bullets, proof line, catch paragraph and comment question from the new style.
+For a pure version: remove the bold, swap the link for "Search [name] to apply", and end with the reframe line,
+the question and a P.S. pointing to his portfolio site.
+
+## Filled example (Taj's own words, InnoFounder Hamburg, facts checked 13 Dec 2026 on innovationsstarter.com/innofounder)
+
+### LinkedIn
+```
+𝐀 𝐆𝐞𝐫𝐦𝐚𝐧 𝐜𝐢𝐭𝐲 𝐰𝐢𝐥𝐥 𝐩𝐚𝐲 𝐲𝐨𝐮 €𝟐,𝟓𝟎𝟎 𝐚 𝐦𝐨𝐧𝐭𝐡 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐲𝐨𝐮𝐫 𝐨𝐰𝐧 𝐬𝐭𝐚𝐫𝐭𝐮𝐩.
+
+For up to 18 months. Up to €75,000 per startup. Nothing to pay back, and nobody takes a share of your company.
+
+178 teams have already got it. More than €12.7 million given out since 2018.
+
+The program is InnoFounder, run by IFB Innovationsstarter for the City of Hamburg. It's public money, not a VC deal.
+
+𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐠𝐞𝐭:
+
+👉 Up to €2,500 per founder each month, for up to 18 months
+👉 Up to €75,000 per startup, as a grant
+👉 Spend it on salaries, equipment and other startup costs
+👉 Feedback on your business model and a practice pitch while you apply
+👉 A way into one of Hamburg's biggest startup networks
+
+𝐖𝐡𝐨 𝐢𝐭'𝐬 𝐟𝐨𝐫:
+
+👉 New startups, mostly digital, with a product that can scale
+👉 Solo founders or teams. Up to 3 people per team get funded
+👉 Not founded yet, or founded less than a year ago
+
+𝐇𝐨𝐰 𝐭𝐨 𝐚𝐩𝐩𝐥𝐲:
+
+👉 Online form with a pitch deck (20 slides max) and a project plan (5 pages max)
+👉 English is fine, and you can pitch in English
+👉 A 90-minute meeting, then a 10-minute pitch to the committee
+👉 Plan for about 12 weeks from form to decision
+
+𝐓𝐡𝐞 𝐜𝐚𝐭𝐜𝐡, 𝐛𝐞𝐟𝐨𝐫𝐞 𝐲𝐨𝐮 𝐠𝐞𝐭 𝐞𝐱𝐜𝐢𝐭𝐞𝐝:
+
+It's Hamburg only. Your company has to be based in Hamburg, or at least half the founders have to live there. Most of the work has to happen there too. The €75,000 is per startup, so 3 founders on the full amount use it up in 10 months. And if you've already registered, apply at least 14 days before your company turns one.
+
+So you can't take it from Karachi. But if you're studying in Germany, or planning the move, this could pay for your first 18 months.
+
+𝐃𝐞𝐚𝐝𝐥𝐢𝐧𝐞: none. The committee meets about every 6 to 8 weeks.
+
+Apply here: https://innovationsstarter.com/innofounder/
+
+Who would you build your startup with in Hamburg?
+
+Send it to a friend who's studying in Germany.
+♻️ Repost to help someone find this.
+Follow Taj Magsi for AI bites and funded opportunities: https://www.linkedin.com/in/tajmagsi
+```
+
+### X thread
+```
+1/
+A German city will pay you €2,500 a month to build your own startup.
+
+Up to 18 months.
+Up to €75,000 per startup.
+It's a grant, so nobody takes a share.
+
+Here's the program, and the catch 🧵
+
+2/
+It's InnoFounder, run by IFB Innovationsstarter for the City of Hamburg.
+
+178 teams funded since 2018. More than €12.7M given out.
+
+Public money, not a VC.
+
+3/
+Who it's for:
+• Mostly digital startups that can scale
+• Solo founders or teams, up to 3 funded
+• Not founded yet, or under 1 year old
+• Apply with a 20-slide deck and a 5-page plan
+• English is fine
+
+4/
+The catch: it's Hamburg only.
+
+Your company has to be based there, or half the founders have to live there, and most of the work happens there.
+
+Not from Karachi. But if you study in Germany or plan the move, save this.
+
+5/
+No deadline. The committee meets every 6 to 8 weeks, and a decision takes about 12 weeks.
+
+Apply: https://innovationsstarter.com/innofounder/
+
+Send this to a friend who's studying in Germany.
+```
