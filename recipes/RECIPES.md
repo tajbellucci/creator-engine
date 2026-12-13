@@ -74,7 +74,7 @@ House style he never breaks: one idea per post; lines ≤ ~12 words; one-line pa
 **2026 fit**: carousels at 6.6% ER are the strongest static format; his scrappy-beats-branded rule still holds.
 
 ### R13 — Opportunity Breakdown
-**When**: sharing a funded program (grant, fellowship, residency, internship). Taj's "funded opportunities" pillar.
+**When**: sharing a funded program (grant, fellowship, residency, internship) that anyone in the Global South or the Middle East can apply to from home. Taj's "funded opportunities" pillar.
 **Skeleton**: `[Who] pays you [amount] for [time], [what it doesn't cost] / [proof: N funded, total, since year] / [program + who runs it + money source] / What you get: 👉… / Who it's for: 👉… / How to apply: 👉… / The catch: [prose paragraph] / [reframe or audience line] / [question] / [CTA]`
 **Evidence**: a founder-grant post Taj shared (670 reactions, 52 comments, 36 reposts, Dec 2026). Full template, image spec and a filled InnoFounder example in [r13-opportunity-breakdown.md](r13-opportunity-breakdown.md).
 **2026 fit**: strong — the honest catch paragraph builds trust and the question drives comments. Check every figure on the official page the day you post.

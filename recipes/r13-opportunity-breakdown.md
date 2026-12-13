@@ -4,6 +4,14 @@ Pattern taken from another creator's founder-grant post that Taj shared on 13 De
 (670 reactions, 52 comments, 36 reposts when he saw it). Structure and voice only.
 Never reuse that post's sentences, photo or branding.
 
+## Which programs this style is for (Taj's rule, 13 Dec 2026)
+
+- Only opportunities open to everyone, picked for people in the Global South and the Middle East (Pakistan, South Asia, Africa, the Middle East). This is his positioning for these posts.
+- Someone there must be able to apply from home. Skip programs that need a residence, company or citizenship in one rich country.
+- Prefer funded ones (grant, stipend or salary, no fee).
+- The catch section covers real limits that still apply to everyone: age, degree, stage, a move after you're picked, a cost.
+- Name a Global South or Middle East place in the "who this works for" line when the official page supports it.
+
 ## What makes it work
 
 1. **Money hook, in plain words.** Two short sentences: who pays, how much, for how long, and what it doesn't cost you. Then one line that it's open now.
@@ -113,7 +121,7 @@ the 👉 bullets, proof line, catch paragraph and comment question from the new 
 For a pure version: remove the bold, swap the link for "Search [name] to apply", and end with the reframe line,
 the question and a P.S. pointing to his portfolio site.
 
-## Filled example (Taj's own words, InnoFounder Hamburg, facts checked 13 Dec 2026 on innovationsstarter.com/innofounder)
+## Old example, parked because it's Hamburg only (Taj's own words, InnoFounder Hamburg, facts checked 13 Dec 2026 on innovationsstarter.com/innofounder)
 
 ### LinkedIn
 ```
