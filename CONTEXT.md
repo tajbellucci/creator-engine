@@ -2,7 +2,7 @@
 
 This file keeps every Claude in step: Claude chat (the "Social media" project), Claude Code, and the social-media channel in Claude Duet. Read it before you draft or post anything. After any post, decision or new rule, update it and commit.
 
-Last updated: 15 Dec 2026 (Karachi time).
+Last updated: 16 Dec 2026 (Karachi time).
 
 Note: this repo is public. Keep phone numbers, addresses, family, health, private money figures, other people's emails and account or post ids out of it.
 
@@ -54,6 +54,7 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 | 13 Dec 2026, 5:46 PM | Thiel Fellowship (R13) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
 | 14 Dec 2026 | KAUST research internship (VSRP) | X 9 AM, LinkedIn 5 PM | Scheduled on Buffer for that day |
 | 15 Dec 2026, 1:25 AM | BlueDot Frontier AI Governance | LinkedIn + 3-post X thread | Posted; he adds the @ tag on LinkedIn |
+| 16 Dec 2026, 11:14 PM | Gates Cambridge scholarship (R13, move-abroad persona) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
 | 13 Dec 2026 | InnoFounder Hamburg | none | Parked: Hamburg only |
 
@@ -61,7 +62,7 @@ Drafts for all of these are in `social-posts/drafts/`. Images are in the Claude 
 
 ## Open items
 
-- He still adds the "@Taj Magsi" tag on the live LinkedIn posts for Thiel and BlueDot.
+- He still adds the "@Taj Magsi" tag on the live LinkedIn posts for Thiel, BlueDot and Gates Cambridge.
 - `STATE.md` and `PLAN.md` are from July and out of date. This file is the current state.
 
 ## How to keep this in sync
