@@ -1,4 +1,4 @@
-# Gates Cambridge posts, R13 style, draft 16 Dec 2026 (Karachi)
+# Gates Cambridge posts, R13 style, draft v2 16 Dec 2026 (opening in the Thiel R13 style, his ask) (Karachi)
 
 Taj's pick (16 Dec): Gates Cambridge, for the Global South move-abroad persona, near deadline.
 Facts from gatescambridge.org (apply, eligibility, timeline, scholarship pages), read 15-16 Dec 2026: for citizens of any
@@ -11,11 +11,13 @@ Gates section with four short answers plus a Gates reference; shortlist by 8 Mar
 
 ## LinkedIn (he edits the live post to make @Taj Magsi a real tag)
 
-𝐂𝐚𝐦𝐛𝐫𝐢𝐝𝐠𝐞. 𝐅𝐮𝐥𝐥𝐲 𝐟𝐮𝐧𝐝𝐞𝐝. 𝐅𝐥𝐢𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐯𝐢𝐬𝐚 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝.
+𝐘𝐨𝐮 𝐜𝐚𝐧 𝐠𝐞𝐭 𝐚 𝐟𝐮𝐥𝐥𝐲 𝐟𝐮𝐧𝐝𝐞𝐝 𝐦𝐚𝐬𝐭𝐞𝐫'𝐬 𝐨𝐫 𝐏𝐡𝐃 𝐚𝐭 𝐂𝐚𝐦𝐛𝐫𝐢𝐝𝐠𝐞. 𝐀𝐧𝐝 𝐲𝐨𝐮𝐫 𝐟𝐥𝐢𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐯𝐢𝐬𝐚 𝐚𝐫𝐞 𝐩𝐚𝐢𝐝 𝐭𝐨𝐨.
 
-𝐈𝐟 𝐲𝐨𝐮 𝐥𝐢𝐯𝐞 𝐨𝐮𝐭𝐬𝐢𝐝𝐞 𝐭𝐡𝐞 𝐔𝐊, 𝐲𝐨𝐮 𝐜𝐚𝐧 𝐚𝐩𝐩𝐥𝐲, 𝐚𝐧𝐝 𝐦𝐚𝐧𝐲 𝐜𝐨𝐮𝐫𝐬𝐞𝐬 𝐜𝐥𝐨𝐬𝐞 𝐨𝐧 𝟔 𝐉𝐚𝐧𝐮𝐚𝐫𝐲.
+Your fees are covered. You get £23,152 a year to live on. Many courses close on 6 January.
 
-It's called Gates Cambridge. It started in 2000 with a gift from the Gates Foundation, and it pays for a PhD or a one-year master's at the University of Cambridge. Its scholars come from more than 100 countries.
+It's been running since 2000, and its scholars come from more than 100 countries.
+
+The program is Gates Cambridge, started with a gift from the Gates Foundation. It backs people from outside the UK who want to study at Cambridge and improve other people's lives.
 
 𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐠𝐞𝐭:
 
@@ -44,6 +46,8 @@ It's called Gates Cambridge. It started in 2000 with a gift from the Gates Found
 
 It's one of the hardest scholarships in the world to win. Only about 70 people get it each year, and you also need a place at Cambridge, which is hard on its own. The 6 January date is only for courses with that funding deadline. The other courses closed on 8 December, so check yours first. And there's no funding for a partner.
 
+Citizens of any country outside the UK can apply. So if you're in Pakistan, Egypt or Nigeria and already planning a master's or PhD, this is worth your time.
+
 𝐃𝐞𝐚𝐝𝐥𝐢𝐧𝐞: 6 Jan 2027, 11:59 PM UK time (7 Jan, 4:59 AM in Pakistan). Interviews are in March and offers come in April.
 
 Apply here: https://www.gatescambridge.org/apply/
@@ -58,13 +62,17 @@ Follow @Taj Magsi for AI bites and funded opportunities.
 ## X thread (free account, each post under 280 characters)
 
 1/
-Cambridge. Fully funded. Flights and visa included.
+A fully funded master's or PhD at Cambridge.
+Fees paid.
+Flights and visa paid too.
 
-If you live outside the UK, you can apply for Gates Cambridge, and many courses close on 6 Jan.
+If you're from outside the UK, many courses close on 6 Jan.
 
 Here's how it works, and the catch 🧵
 
 2/
+It's Gates Cambridge, running since 2000.
+
 What you get:
 • Full university fees
 • £23,152 a year to live on
@@ -85,6 +93,8 @@ One form covers the place and the scholarship.
 The catch: only about 70 people win it each year, and you also need a place at Cambridge.
 
 6 Jan is only for courses with that funding deadline. Others closed on 8 Dec, so check your course first.
+
+But if you're in Pakistan, Egypt or Nigeria, look at this.
 
 5/
 Deadline: 6 Jan, 11:59 PM UK time (7 Jan, 4:59 AM Pakistan).
