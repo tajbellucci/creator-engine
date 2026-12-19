@@ -2,7 +2,7 @@
 
 This file keeps every Claude in step: Claude chat (the "Social media" project), Claude Code, and the social-media channel in Claude Duet. Read it before you draft or post anything. After any post, decision or new rule, update it and commit.
 
-Last updated: 15 Dec 2026 (Karachi time).
+Last updated: 19 Dec 2026 (Karachi time).
 
 Note: this repo is public. Keep phone numbers, addresses, family, health, private money figures, other people's emails and account or post ids out of it.
 
@@ -52,6 +52,7 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 |---|---|---|---|
 | 12 Dec 2026 | Astera Residency ("Why not you?" version) | LinkedIn + X thread | Posted |
 | 13 Dec 2026, 5:46 PM | Thiel Fellowship (R13) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
+| 19 Dec 2026, 4:43 PM (Karachi) | CFI AI Research Fellowship (text only, no image) | LinkedIn + 5-post X thread, both shared now via Buffer | Posted; the drafts are in `social-posts/drafts/cfi-ai-research-fellowship-posts.md`. Taj still adds the @ tag on LinkedIn |
 | 14 Dec 2026 | KAUST research internship (VSRP) | X 9 AM, LinkedIn 5 PM | Scheduled on Buffer for that day |
 | 15 Dec 2026, 1:25 AM | BlueDot Frontier AI Governance | LinkedIn + 3-post X thread | Posted; he adds the @ tag on LinkedIn |
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
