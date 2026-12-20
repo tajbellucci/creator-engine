@@ -54,6 +54,7 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 | 13 Dec 2026, 5:46 PM | Thiel Fellowship (R13) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
 | 14 Dec 2026 | KAUST research internship (VSRP) | X 9 AM, LinkedIn 5 PM | Scheduled on Buffer for that day |
 | 15 Dec 2026, 1:25 AM | BlueDot Frontier AI Governance | LinkedIn + 3-post X thread | Posted; he adds the @ tag on LinkedIn |
+| 20 Dec 2026, 6 PM | Vibe coded app launch checklist (builder style, "Important: read this before your vibe coded app goes live") | LinkedIn + single X post | Scheduled on Buffer after his yes |
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
 | 13 Dec 2026 | InnoFounder Hamburg | none | Parked: Hamburg only |
 
