@@ -57,7 +57,7 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
 | 13 Dec 2026 | InnoFounder Hamburg | none | Parked: Hamburg only |
 | 16 Dec 2026 | Gates Cambridge | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
-| 24 Dec 2026 | Stipendium Hungaricum (deadline extended to 1 Feb 2027) | LinkedIn + 5-post X thread | Drafted, waiting for his yes |
+| 24 Dec 2026, 4:24 PM | Stipendium Hungaricum (deadline extended to 1 Feb 2027) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
 
 Drafts for all of these are in `social-posts/drafts/`. Images are in the Claude Duet channel's files.
 
