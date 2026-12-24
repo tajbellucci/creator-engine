@@ -1,5 +1,6 @@
 # Stipendium Hungaricum posts, R13 style, draft v1, 24 Dec 2026 (Karachi)
 
+v2 (24 Dec): stipend shown by level after Taj asked. PhD call 2027/28: HUF 140,000 (~EUR 385) semesters 1-4, HUF 180,000 (~EUR 495) semesters 5-8.
 Facts checked 24 Dec 2026 on Hungary's official pages:
 - apply.stipendiumhungaricum.hu news, 22 Dec 2026: 2027/28 deadline extended to 1 Feb 2027, 2 PM CET (6 PM Pakistan). Main site stipendiumhungaricum.hu offline 23 Dec to 4 Jan; the apply site stays up.
 - 2027/28 BA/MA call PDF (stipendiumhungaricum.hu, Dec 2026): no tuition; HUF 43,700 a month (about EUR 120) for BA/MA, 12 months a year; free dorm place or HUF 40,000 a month (about EUR 110); medical insurance plus extra up to HUF 65,000 a year; only part of living costs, own funds needed; up to 2 programmes; must also apply to your Sending Partner and be nominated (partner can set an earlier date); entrance exams Mar-May, pass mark 56/100; results from end of June; start Sept 2027; born on or before 31 Aug 2009; most programmes in English; first-year Hungarian course required to keep the full stipend; no application fee, avoid agencies. Pakistan, Egypt, Nigeria are on the partner list.
@@ -18,7 +19,7 @@ The program is Stipendium Hungaricum, Hungary's government scholarship, run by t
 𝐖𝐡𝐚𝐭 𝐲𝐨𝐮 𝐠𝐞𝐭:
 
 👉 No tuition fees for your whole degree
-👉 About €120 a month to live on (HUF 43,700, bachelor's and master's)
+👉 A monthly stipend: about €120 for bachelor's and master's, and about €385 for a PhD (about €495 in years 3 and 4)
 👉 A free dorm place, or about €110 a month towards rent
 👉 Medical insurance
 👉 Most programmes are taught in English
@@ -39,7 +40,7 @@ The program is Stipendium Hungaricum, Hungary's government scholarship, run by t
 
 𝐓𝐡𝐞 𝐜𝐚𝐭𝐜𝐡, 𝐛𝐞𝐟𝐨𝐫𝐞 𝐲𝐨𝐮 𝐠𝐞𝐭 𝐞𝐱𝐜𝐢𝐭𝐞𝐝:
 
-The money is small. €120 a month won't cover life in Budapest, and the scholarship says plainly that you need your own funds too. You also need your country's nomination, and your Sending Partner can close earlier than 1 February. In your first year, you have to pass a Hungarian language course to keep your full stipend.
+The bachelor's and master's stipend is small. €120 a month won't cover life in Budapest. PhD students get more, but the scholarship says plainly that you need your own funds too. You also need your country's nomination, and your Sending Partner can close earlier than 1 February. In your first year, you have to pass a Hungarian language course to keep your full stipend.
 
 But a degree in the EU with no tuition is rare. So if you're in Pakistan, Egypt or Nigeria and can cover part of your living costs, this is worth your time.
 
@@ -54,7 +55,7 @@ Send it to a friend who says studying abroad is too expensive.
 Follow @Taj Magsi for AI bites and funded opportunities.
 
 
-## X thread (free account, each post under 280 characters; lengths 175, 234, 246, 233, 152)
+## X thread (free account, each post under 280 characters; lengths 175, 245, 246, 241, 152)
 
 1/
 Study in Europe with no tuition fees.
@@ -70,7 +71,7 @@ It's Stipendium Hungaricum, Hungary's government scholarship.
 
 What you get:
 • No tuition fees
-• About €120 a month to live on
+• €120 a month (BA/MA), €385 to €495 (PhD)
 • A free dorm place, or about €110 a month for rent
 • Medical insurance
 • Most courses taught in English
@@ -84,7 +85,7 @@ Who it's for:
 • Apply to your country's Sending Partner too (HEC in Pakistan)
 
 4/
-The catch: the money is small. €120 a month won't cover life in Budapest, so plan your own funds.
+The catch: the BA/MA stipend is small. €120 a month won't cover life in Budapest, so plan your own funds.
 
 You also need your country's nomination, and your Sending Partner can close before 1 Feb.
 
