@@ -28,6 +28,8 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 
 ## Image style
 
+- 24 Dec: he disliked the screenshot card for Stipendium Hungaricum and wanted a viral one showing the money. New money card (black, big yellow amount, short tags, deadline bar, same footer) is in `social-posts/stipendium-hungaricum/` in the Duet files. Use it as an option next to the screenshot style.
+
 - A screenshot of the programme's own page, hero header only (nothing below it), in a plain browser frame: three dots, no URL bar, no tag, no menu icon. The page fills the card.
 - Footer: "<Programme> · <deadline>" and "Taj Magsi".
 - Sizes: LinkedIn 1080x1350, X 1600x900.
@@ -57,7 +59,8 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
 | 13 Dec 2026 | InnoFounder Hamburg | none | Parked: Hamburg only |
 | 16 Dec 2026 | Gates Cambridge | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
-| 24 Dec 2026, 4:24 PM | Stipendium Hungaricum (deadline extended to 1 Feb 2027) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
+| 24 Dec 2026, 4:24 PM | Stipendium Hungaricum v2 (hero screenshot card) | LinkedIn + 5-post X thread | Replaced; he deletes these live posts himself |
+| 24 Dec 2026, 4:38 PM | Stipendium Hungaricum v3 ("Hungary will pay you to study in Europe", money card) | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
 
 Drafts for all of these are in `social-posts/drafts/`. Images are in the Claude Duet channel's files.
 
