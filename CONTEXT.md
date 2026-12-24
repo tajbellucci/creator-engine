@@ -2,7 +2,7 @@
 
 This file keeps every Claude in step: Claude chat (the "Social media" project), Claude Code, and the social-media channel in Claude Duet. Read it before you draft or post anything. After any post, decision or new rule, update it and commit.
 
-Last updated: 15 Dec 2026 (Karachi time).
+Last updated: 24 Dec 2026 (Karachi time).
 
 Note: this repo is public. Keep phone numbers, addresses, family, health, private money figures, other people's emails and account or post ids out of it.
 
@@ -56,6 +56,8 @@ Note: this repo is public. Keep phone numbers, addresses, family, health, privat
 | 15 Dec 2026, 1:25 AM | BlueDot Frontier AI Governance | LinkedIn + 3-post X thread | Posted; he adds the @ tag on LinkedIn |
 | 11 Dec 2026 | Claude Corps fellowship | none | Parked: US only |
 | 13 Dec 2026 | InnoFounder Hamburg | none | Parked: Hamburg only |
+| 16 Dec 2026 | Gates Cambridge | LinkedIn + 5-post X thread | Posted; he adds the @ tag on LinkedIn |
+| 24 Dec 2026 | Stipendium Hungaricum (deadline extended to 1 Feb 2027) | LinkedIn + 5-post X thread | Drafted, waiting for his yes |
 
 Drafts for all of these are in `social-posts/drafts/`. Images are in the Claude Duet channel's files.
 
